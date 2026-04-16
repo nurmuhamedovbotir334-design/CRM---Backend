@@ -1,0 +1,40 @@
+import { Router, type IRouter } from "express";
+import healthRouter from "./health";
+import authRouter from "./auth";
+import dashboardRouter from "./dashboard";
+import studentsRouter from "./students";
+import teachersRouter from "./teachers";
+import classesRouter from "./classes";
+import gradesRouter from "./grades";
+import attendanceRouter from "./attendance";
+import paymentsRouter from "./payments";
+import scheduleRouter from "./schedule";
+import announcementsRouter from "./announcements";
+import menuRouter from "./menu";
+import ratingsRouter from "./ratings";
+import managersRouter from "./managers";
+import notificationsRouter from "./notifications";
+import roomsRouter from "./rooms";
+import storiesRouter from "./stories";
+
+const router: IRouter = Router();
+
+router.use(healthRouter);
+router.use("/auth", authRouter);
+router.use("/dashboard", dashboardRouter);
+router.use("/students", studentsRouter);
+router.use("/teachers", teachersRouter);
+router.use("/managers", managersRouter);
+router.use("/classes", classesRouter);
+router.use("/grades", gradesRouter);
+router.use("/attendance", attendanceRouter);
+router.use("/payments", paymentsRouter);
+router.use("/schedule", scheduleRouter);
+router.use("/announcements", announcementsRouter);
+router.use("/menu", menuRouter);
+router.use("/ratings", ratingsRouter);
+router.use("/notifications", notificationsRouter);
+router.use("/rooms", roomsRouter);
+router.use("/stories", storiesRouter);
+
+export default router;
